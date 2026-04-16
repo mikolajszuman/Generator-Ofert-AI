@@ -1,0 +1,6 @@
+Srodowisko i biblioteki:
+1. Kompilator: MinGW/GCC (via MSYS2) [cite: 39]
+2. Framework GUI: Qt6 (base) [cite: 29, 54]
+3. Model Jezykowy: Ollama (model llama3.2:1b) [cite: 13, 16]
+4. Biblioteki C++: httplib.h, json.hpp (dolaczone do projektu)
+5. System operacyjny: MS Windows [cite: 44]
